@@ -11,7 +11,6 @@ osm_id,feat_type,key,value,commentary
 8671184,relation,last_update,4-11-2020,Feature has not been updated in 5 years or more
 9483615,relation,last_update,15-10-2007,Feature has not been updated in 5 years or more
 9567826,relation,last_update,9-8-2004,Feature has not been updated in 5 years or more
-9599725,relation,last_update,30-6-2017,Feature has not been updated in 5 years or more
 9962009,relation,last_update,12-10-2020,Feature has not been updated in 5 years or more
 10304700,relation,last_update,22-8-2008,Feature has not been updated in 5 years or more
 10755655,relation,last_update,30-6-2015,Feature has not been updated in 5 years or more
@@ -51,6 +50,8 @@ osm_id,feat_type,key,value,commentary
 21222655,relation,last_update,7-4-2010,Feature has not been updated in 5 years or more
 21227091,relation,last_update,27-5-2013,Feature has not been updated in 5 years or more
 21599665,relation,last_update,9-8-2004,Feature has not been updated in 5 years or more
+21918588,relation,last_update,16-4-2021,Feature has not been updated in 5 years or more
+22051434,relation,last_update,29-1-2021,Feature has not been updated in 5 years or more
 19072010,way,last_update,28-5-2011,Feature has not been updated in 5 years or more
 24252769,way,last_update,16-8-2021,Feature has not been updated in 5 years or more
 24252784,way,last_update,1-7-2021,Feature has not been updated in 5 years or more
@@ -3551,7 +3552,6 @@ osm_id,feat_type,key,value,commentary
 445729531,way,last_update,4-10-2016,Feature has not been updated in 5 years or more
 445729536,way,last_update,4-10-2016,Feature has not been updated in 5 years or more
 445729538,way,last_update,4-10-2016,Feature has not been updated in 5 years or more
-445731344,way,last_update,4-10-2016,Feature has not been updated in 5 years or more
 445731347,way,last_update,4-10-2016,Feature has not been updated in 5 years or more
 445805426,way,last_update,4-10-2016,Feature has not been updated in 5 years or more
 445805427,way,last_update,4-10-2016,Feature has not been updated in 5 years or more

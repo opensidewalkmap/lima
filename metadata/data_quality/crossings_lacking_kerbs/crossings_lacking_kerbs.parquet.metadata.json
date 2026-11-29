@@ -70,17 +70,17 @@
     "geometry": "https://opensidewalkmap.github.io/lima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-11-29T16:52:30+00:00",
+    "updated": "2026-11-29T17:28:13+00:00",
     "node_registry": {
       "Data Fetching": "2026-11-25T21:22:46Z",
-      "Versioning Data": "2026-11-22T16:28:07Z",
-      "Data Pre-Processing": "2026-11-29T16:34:12Z",
-      "Data Quality Tool": "2026-11-29T16:38:08Z",
+      "Versioning Data": "2026-11-29T17:25:09Z",
+      "Data Pre-Processing": "2026-11-29T17:25:16Z",
+      "Data Quality Tool": "2026-11-29T17:25:30Z",
       "Completeness Analysis": "2026-11-29T16:52:16Z",
-      "Statistical Charts": "2026-11-29T16:52:30Z",
-      "OSWM Codebase Revision": "6f811852641f5dfab29d522535556999c683d8eb",
-      "Pipeline Success": "2026-11-28T16:30:31Z",
-      "Wiki check for keys": "2026-11-22T16:31:09Z"
+      "Statistical Charts": "2026-11-29T17:25:36Z",
+      "OSWM Codebase Revision": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
+      "Pipeline Success": "2026-11-29T17:20:15Z",
+      "Wiki check for keys": "2026-11-29T17:28:13Z"
     }
   },
   "lineage": {
@@ -103,7 +103,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-11-29T16:52:30+00:00",
+    "generated_at": "2026-11-29T17:28:13+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
@@ -118,10 +118,10 @@
     "download_url": "https://opensidewalkmap.github.io/lima/data/data_quality/crossings_lacking_kerbs/crossings_lacking_kerbs.parquet",
     "media_type": "application/vnd.apache.parquet",
     "format": "GeoParquet",
-    "byte_size": 296403,
+    "byte_size": 296468,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "64a1bfd134995545ec4a98dcb5728e529163c4a49f8600e17aba28accf27f351"
+      "value": "6646bc44c04c8e23114f2c527772e7b7d48b6cc9ff0de50de4a3648b438cfd23"
     }
   },
   "links": [
