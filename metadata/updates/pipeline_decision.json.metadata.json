@@ -82,10 +82,10 @@
     "download_url": "https://opensidewalkmap.github.io/lima/data/updates/pipeline_decision.json",
     "media_type": "application/json",
     "format": "JSON",
-    "byte_size": 367,
+    "byte_size": 353,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "7ecf28f81f1257047ae94f5f39341487b7dd524976a22709ccacb69909a726c9"
+      "value": "0f0cd7ed30f1ae4704ab72efbabafe1b50e2e51703a51e1802c94750e733f056"
     }
   },
   "links": [
