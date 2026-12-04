@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/lima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-11-29T17:28:13+00:00",
+    "updated": "2026-12-04T17:00:11+00:00",
     "node_registry": {
       "Data Fetching": "2026-11-25T21:22:46Z",
       "Versioning Data": "2026-11-29T17:25:09Z",
-      "Data Pre-Processing": "2026-11-29T17:25:16Z",
-      "Data Quality Tool": "2026-11-29T17:25:30Z",
-      "Completeness Analysis": "2026-11-29T16:52:16Z",
-      "Statistical Charts": "2026-11-29T17:25:36Z",
+      "Data Pre-Processing": "2026-12-04T16:32:44Z",
+      "Data Quality Tool": "2026-12-04T16:36:39Z",
+      "Completeness Analysis": "2026-12-04T16:59:57Z",
+      "Statistical Charts": "2026-12-04T17:00:11Z",
       "OSWM Codebase Revision": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
-      "Pipeline Success": "2026-11-29T17:20:15Z",
+      "Pipeline Success": "2026-11-30T20:35:35Z",
       "Wiki check for keys": "2026-11-29T17:28:13Z"
     }
   },
@@ -103,11 +103,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-11-29T17:28:13+00:00",
+    "generated_at": "2026-12-04T17:00:11+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
-      "commit_date": "2026-11-28T15:11:44-03:00"
+      "commit": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
+      "commit_date": "2026-12-03T21:33:58-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -118,10 +118,10 @@
     "download_url": "https://opensidewalkmap.github.io/lima/data/data_quality/crossings_lacking_kerbs/crossings_lacking_kerbs.parquet",
     "media_type": "application/vnd.apache.parquet",
     "format": "GeoParquet",
-    "byte_size": 296468,
+    "byte_size": 296218,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "6646bc44c04c8e23114f2c527772e7b7d48b6cc9ff0de50de4a3648b438cfd23"
+      "value": "44083a41457e08c5ab0316091274ff9894e3601c83c55506fc945750f38663ed"
     }
   },
   "links": [
