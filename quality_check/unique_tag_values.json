@@ -2232,6 +2232,7 @@
             "Pasaje Paco Yunque",
             "R. Por Rancos",
             "Serpiente de Oro",
+            "Tulipanes",
             "Libertadores",
             "Pardo",
             "Pasaje 13",
@@ -3784,6 +3785,7 @@
             "2025-05-31",
             "2025-10-29",
             "2023-02-23",
+            "2026-11-25",
             "2025-07-27"
         ],
         "cycleway:right": [
@@ -3853,7 +3855,8 @@
             "23"
         ],
         "junction": [
-            "roundabout"
+            "roundabout",
+            "circular"
         ],
         "area": [
             "yes",

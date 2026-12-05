@@ -1,88 +1,88 @@
 {
   "edge_kind_counts": {
     "crossing": 4019,
-    "footway": 40944,
+    "footway": 40957,
     "sidewalk": 19660,
     "stairs": 6596
   },
-  "feature_count": 71219,
-  "generated_at": "2026-12-04T17:04:22.251586+00:00",
+  "feature_count": 71232,
+  "generated_at": "2026-12-05T17:13:45.652797+00:00",
   "profile_audit": {
     "blind": {
       "most_common_decisive_rules": {
         "barrier_steps": 3095,
         "crossing_tactile_no": 58,
-        "downhill_5_to_8_33": 5859,
+        "downhill_5_to_8_33": 5858,
         "downhill_8_33_to_12_5": 2887,
         "downhill_over_12_5": 6976,
         "smoothness_bad": 5,
         "surface_cobble_sett": 74,
         "surface_grass": 22,
         "surface_gravel": 37,
-        "surface_ground_earth_dirt": 1032
+        "surface_ground_earth_dirt": 1039
       },
       "severity_counts": {
-        "0": 51387,
-        "1": 6876,
+        "0": 51393,
+        "1": 6883,
         "2": 5917,
         "3": 7035,
         "4": 4
       },
       "status_counts": {
-        "hazard_detected": 19832,
-        "insufficient_data": 51330,
+        "hazard_detected": 19839,
+        "insufficient_data": 51336,
         "no_detected_hazard": 57
       }
     },
     "elderly": {
       "most_common_decisive_rules": {
         "barrier_steps": 3095,
-        "downhill_5_to_8_33": 2682,
+        "downhill_5_to_8_33": 2681,
         "downhill_8_33_to_12_5": 1399,
         "downhill_over_12_5": 2888,
-        "kerb_raised": 75,
+        "kerb_raised": 76,
         "surface_compacted_fine_gravel": 94,
-        "surface_ground_earth_dirt": 1032,
+        "surface_ground_earth_dirt": 1039,
         "uphill_5_to_8_33": 3275,
         "uphill_8_33_to_12_5": 1655,
         "uphill_over_12_5": 4091
       },
       "severity_counts": {
-        "0": 51269,
+        "0": 51274,
         "1": 97,
-        "2": 6949,
-        "3": 5924,
+        "2": 6956,
+        "3": 5925,
         "4": 6980
       },
       "status_counts": {
-        "hazard_detected": 19950,
-        "insufficient_data": 51218,
+        "hazard_detected": 19958,
+        "insufficient_data": 51223,
         "no_detected_hazard": 51
       }
     },
     "pedestrian": {
       "most_common_decisive_rules": {
         "barrier_steps": 2796,
-        "downhill_5_to_8_33": 2853,
+        "downhill_5_to_8_33": 2852,
         "downhill_8_33_to_12_5": 1399,
         "downhill_over_12_5": 2888,
-        "kerb_raised": 72,
+        "kerb_raised": 73,
         "surface_cobble_sett": 71,
-        "surface_ground_earth_dirt": 1056,
+        "surface_ground_earth_dirt": 1063,
         "uphill_5_to_8_33": 3428,
         "uphill_8_33_to_12_5": 1655,
         "uphill_over_12_5": 4091
       },
       "severity_counts": {
-        "0": 51366,
-        "1": 9817,
+        "0": 51371,
+        "1": 9825,
         "2": 3056,
         "3": 6979,
         "4": 1
       },
       "status_counts": {
-        "hazard_detected": 19853,
-        "insufficient_data": 51307,
+        "hazard_detected": 19861,
+        "insufficient_data": 51312,
         "no_detected_hazard": 59
       }
     },
@@ -92,23 +92,23 @@
         "downhill_5_to_8_33": 2606,
         "downhill_8_33_to_12_5": 1254,
         "downhill_over_12_5": 1384,
-        "kerb_raised": 78,
+        "kerb_raised": 79,
         "surface_compacted_fine_gravel": 100,
-        "surface_ground_earth_dirt": 1164,
+        "surface_ground_earth_dirt": 1170,
         "uphill_5_to_8_33": 3180,
         "uphill_8_33_to_12_5": 1496,
         "uphill_over_12_5": 5595
       },
       "severity_counts": {
-        "0": 51267,
+        "0": 51272,
         "1": 0,
         "2": 5883,
-        "3": 3908,
-        "4": 10161
+        "3": 3915,
+        "4": 10162
       },
       "status_counts": {
-        "hazard_detected": 19952,
-        "insufficient_data": 51218,
+        "hazard_detected": 19960,
+        "insufficient_data": 51223,
         "no_detected_hazard": 49
       }
     }
@@ -117,7 +117,7 @@
   "ruleset_version": "0.1.0",
   "schema_version": 1,
   "slope_source_counts": {
-    "copernicus_glo30": 68103,
+    "copernicus_glo30": 68116,
     "copernicus_glo90": 2138,
     "direct_osm_numeric": 19,
     "missing": 959
