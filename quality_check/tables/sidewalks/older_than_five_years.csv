@@ -3147,6 +3147,7 @@ osm_id,feat_type,key,value,commentary
 460360132,way,last_update,18-12-2016,Feature has not been updated in 5 years or more
 460360135,way,last_update,18-12-2016,Feature has not been updated in 5 years or more
 460360138,way,last_update,17-12-2020,Feature has not been updated in 5 years or more
+460365486,way,last_update,5-12-2021,Feature has not been updated in 5 years or more
 460367927,way,last_update,18-12-2016,Feature has not been updated in 5 years or more
 460373151,way,last_update,18-12-2016,Feature has not been updated in 5 years or more
 460373153,way,last_update,17-9-2019,Feature has not been updated in 5 years or more
@@ -3577,6 +3578,8 @@ osm_id,feat_type,key,value,commentary
 468556905,way,last_update,27-3-2019,Feature has not been updated in 5 years or more
 468556906,way,last_update,16-10-2021,Feature has not been updated in 5 years or more
 468556907,way,last_update,27-3-2019,Feature has not been updated in 5 years or more
+468556908,way,last_update,5-12-2021,Feature has not been updated in 5 years or more
+468556909,way,last_update,5-12-2021,Feature has not been updated in 5 years or more
 468556912,way,last_update,16-10-2021,Feature has not been updated in 5 years or more
 468556913,way,last_update,16-10-2021,Feature has not been updated in 5 years or more
 468556914,way,last_update,24-1-2017,Feature has not been updated in 5 years or more
@@ -10932,6 +10935,7 @@ osm_id,feat_type,key,value,commentary
 957746905,way,last_update,24-6-2021,Feature has not been updated in 5 years or more
 957746907,way,last_update,24-6-2021,Feature has not been updated in 5 years or more
 957746908,way,last_update,24-6-2021,Feature has not been updated in 5 years or more
+957746910,way,last_update,5-12-2021,Feature has not been updated in 5 years or more
 957746912,way,last_update,24-6-2021,Feature has not been updated in 5 years or more
 957746914,way,last_update,24-6-2021,Feature has not been updated in 5 years or more
 957746915,way,last_update,24-6-2021,Feature has not been updated in 5 years or more

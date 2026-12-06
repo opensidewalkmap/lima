@@ -34,16 +34,16 @@
   ],
   "spatial": null,
   "temporal": {
-    "updated": "2026-12-05T17:10:40+00:00",
+    "updated": "2026-12-06T17:16:09+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-04T21:21:30Z",
+      "Data Fetching": "2026-12-05T21:22:02Z",
       "Versioning Data": "2026-11-29T17:25:09Z",
-      "Data Pre-Processing": "2026-12-05T16:51:39Z",
-      "Data Quality Tool": "2026-12-05T16:54:44Z",
-      "Completeness Analysis": "2026-12-05T17:10:26Z",
-      "Statistical Charts": "2026-12-05T17:10:40Z",
+      "Data Pre-Processing": "2026-12-06T16:51:26Z",
+      "Data Quality Tool": "2026-12-06T16:55:21Z",
+      "Completeness Analysis": "2026-12-06T17:15:53Z",
+      "Statistical Charts": "2026-12-06T17:16:09Z",
       "OSWM Codebase Revision": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
-      "Pipeline Success": "2026-12-04T17:27:19Z",
+      "Pipeline Success": "2026-12-05T17:33:03Z",
       "Wiki check for keys": "2026-11-29T17:28:13Z"
     }
   },
@@ -66,7 +66,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-05T17:10:40+00:00",
+    "generated_at": "2026-12-06T17:16:09+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
@@ -81,10 +81,10 @@
     "download_url": "https://opensidewalkmap.github.io/lima/data/processed/roads_for_completeness.parquet.source.json",
     "media_type": "application/json",
     "format": "JSON",
-    "byte_size": 345,
+    "byte_size": 30,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "f0b4971aa3666aa43f2593e7a2d5eeb346d4f42e9527ea2d7ece1d3bcd1dbc46"
+      "value": "045b844b8f88f94a269487bd29e4b3cba24ac5fd3639c7bf1018468e4b81f96e"
     }
   },
   "links": [

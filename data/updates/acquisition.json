@@ -2,8 +2,8 @@
     "provider": "geofabrik_pbf",
     "region": "peru",
     "source_url": "https://download.geofabrik.de/south-america/peru/peru-latest.osm.pbf",
-    "snapshot_timestamp": "2026-12-04T21:21:30Z",
-    "acquired_at": "2026-12-05T16:51:30Z",
-    "sha256": "434f76d3d545a9a3b77102b2cf74819959123a45b3089b38264c4ea91c33c5e1",
+    "snapshot_timestamp": "2026-12-05T21:22:02Z",
+    "acquired_at": "2026-12-06T16:51:14Z",
+    "sha256": "ce807abbead51a61ff4933c4ddb5f945480761f98eaa736f17ebb25671217458",
     "cache_hit": false
 }
