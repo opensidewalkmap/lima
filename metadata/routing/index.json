@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/lima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-07T21:40:38+00:00",
+    "updated": "2026-12-08T20:21:50+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-07T21:18:51Z",
+      "Data Fetching": "2026-12-07T21:21:35Z",
       "Versioning Data": "2026-12-06T17:49:30Z",
-      "Data Pre-Processing": "2026-12-07T21:19:01Z",
-      "Data Quality Tool": "2026-12-07T21:22:54Z",
-      "Completeness Analysis": "2026-12-07T21:40:24Z",
-      "Statistical Charts": "2026-12-07T21:40:38Z",
+      "Data Pre-Processing": "2026-12-08T20:00:51Z",
+      "Data Quality Tool": "2026-12-08T20:04:49Z",
+      "Completeness Analysis": "2026-12-08T20:21:36Z",
+      "Statistical Charts": "2026-12-08T20:21:50Z",
       "OSWM Codebase Revision": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
-      "Pipeline Success": "2026-12-06T17:44:24Z",
+      "Pipeline Success": "2026-12-07T22:07:25Z",
       "Wiki check for keys": "2026-12-06T17:52:28Z"
     }
   },
@@ -103,7 +103,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-07T21:40:38+00:00",
+    "generated_at": "2026-12-08T20:21:50+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
@@ -122,7 +122,7 @@
       "byte_size": 2955,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "42fc116a8d5e984b9bf37b8e703bac3dfb15e53eed1fc370cdfdd9e9b2940678"
+        "value": "01330305c327fcf569cbe775d068ea1677abdf350d1e76b4b470b240b9263cd1"
       }
     },
     {
@@ -143,10 +143,10 @@
       "metadata": "https://opensidewalkmap.github.io/lima/metadata/routing/network.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 7295281,
+      "byte_size": 7274809,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "9bae92fa1eb29e6724c63feb7caeaaf4f61448bfadea4614e6ae506a5eabbee7"
+        "value": "be65a71280ee20f28e465fd62dbb67060523f0988d1f371ebcc367c0f0f26cc7"
       }
     },
     {
@@ -155,10 +155,10 @@
       "metadata": "https://opensidewalkmap.github.io/lima/metadata/routing/network.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 21380259,
+      "byte_size": 21372007,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "19f8abe9a9961fe61d086a9941655509faba4c573dcb0be5a4b131d5d83f823d"
+        "value": "3adaad9d916044f776971dc1edf1e85b430038f58ef1ad8fd9426d78dc4de366"
       }
     },
     {
@@ -194,7 +194,7 @@
       "byte_size": 219,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "89bd64667f83713b9b74c467f4714f500e3d23fb444571c7d2d56f7b94aae439"
+        "value": "5c945f3a15f7e878ed065ca768b68ea7e3dedbfb332d10f4f87e40e4127ea4b9"
       }
     }
   ],

@@ -320,7 +320,7 @@
     <header>
         <div class="header-inner">
             <h1>&#x1F6B6; OSWM Data Acquisition &mdash; Lima</h1>
-            <span class="timestamp">2026-12-07 22:07 UTC</span>
+            <span class="timestamp">2026-12-08 20:49 UTC</span>
         </div>
     </header>
 
@@ -365,23 +365,7 @@ const pmtilesProtocol = new PmtilesProtocol();
 maplibregl.addProtocol('pmtiles', pmtilesProtocol.tile);
 const BASEMAP_URL = new URL('../../data/basemaps/light.pmtiles', import.meta.url).href;
 
-const PROJECTS = [
-  {
-    "id": 1368,
-    "title": "Lubbock Compact - Phase II",
-    "service": "Tasking Manager",
-    "instance": "https://tasks.teachosm.org/",
-    "url": "https://tasks.teachosm.org/projects/1368",
-    "status": "Published",
-    "description": "Texas Tech YouthMappers is partnering with Lubbock Compact and TeachOSM to fill in some of the missing features in the oldest – and traditionally poorest – areas of Lubbock, Texas. Particularly, we are mapping the 54 miles of unpaved roads – most located in poor neighborhoods and neighborhoods of color.  We are also mapping crosswalks near schools to address equitable and safe access to school. Lastly, we are mapping the surrounding buildings and any notable features.",
-    "country": [
-      "United States"
-    ],
-    "matched_keywords": [
-      "walk"
-    ]
-  }
-];
+const PROJECTS = [];
 const SERVICE_STATUS = {
   "Tasking Manager": {
     "status": "ok",
