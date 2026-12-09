@@ -4,27 +4,75 @@
     <title>OSWM Watcher Changeset Activity - Lima</title>
     <link>https://opensidewalkmap.github.io/lima/hub/watcher/index.html</link>
     <description>OSM changeset activity monitoring and deletion watch for OpenSidewalkMap interest features in Lima.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 20:49:49 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 23:47:55 GMT</lastBuildDate>
     <item>
-        <title>[Activity] OSM Changeset 192961467 by RegnitzRiver (2 additions, 1 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192961467</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192961467&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/RegnitzRiver&quot;&gt;RegnitzRiver&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Created footway near Avenida Fernando Wiesse #adt&lt;/p&gt;
+        <title>[Activity] OSM Changeset 192989878 by BikeRoad (11 additions, 0 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/192989878</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192989878&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/BikeRoad&quot;&gt;BikeRoad&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Actualizo mapeo de parque zonal&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
-    &lt;li&gt;Additions (creations): 2&lt;/li&gt;
+    &lt;li&gt;Additions (creations): 11&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 0&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192989878&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192989878&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Tue, 08 Dec 2026 04:11:58 GMT</pubDate>
+        <guid isPermaLink="false">activity_192989878</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193025574 by BikeRoad (0 additions, 3 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193025574</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193025574&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/BikeRoad&quot;&gt;BikeRoad&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Actualizo mapeo de Condominio&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 3&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193025574&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193025574&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Tue, 08 Dec 2026 18:58:28 GMT</pubDate>
+        <guid isPermaLink="false">activity_193025574</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193014855 by BikeRoad (1 additions, 1 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193014855</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193014855&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/BikeRoad&quot;&gt;BikeRoad&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Actualizo mapeo de vias.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 1&lt;/li&gt;
     &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192961467&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192961467&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193014855&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193014855&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Mon, 07 Dec 2026 12:18:22 GMT</pubDate>
-        <guid isPermaLink="false">activity_192961467</guid>
+        <pubDate>Tue, 08 Dec 2026 14:50:31 GMT</pubDate>
+        <guid isPermaLink="false">activity_193014855</guid>
     </item>
     <item>
-        <title>[Activity] OSM Changeset 192964817 by RegnitzRiver (1 additions, 0 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192964817</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192964817&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/RegnitzRiver&quot;&gt;RegnitzRiver&lt;/a&gt;&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193019340 by BikeRoad (0 additions, 1 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193019340</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193019340&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/BikeRoad&quot;&gt;BikeRoad&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Actualizo mapeo de resort el pueblo&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193019340&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193019340&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Tue, 08 Dec 2026 16:25:21 GMT</pubDate>
+        <guid isPermaLink="false">activity_193019340</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193000399 by RegnitzRiver (1 additions, 0 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193000399</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193000399&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/RegnitzRiver&quot;&gt;RegnitzRiver&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Created footway near Avenida Óscar Raimundo Benavides #adt&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
@@ -32,26 +80,10 @@
     &lt;li&gt;Modifications (tags/geom): 0&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192964817&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192964817&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193000399&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193000399&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Mon, 07 Dec 2026 13:43:40 GMT</pubDate>
-        <guid isPermaLink="false">activity_192964817</guid>
-    </item>
-    <item>
-        <title>[Activity] OSM Changeset 192942911 by KielCanal (0 additions, 1 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192942911</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192942911&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/KielCanal&quot;&gt;KielCanal&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Modified highway near Avenida Chillón Trapiche #adt&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
-    &lt;li&gt;Deletions: 0&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192942911&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192942911&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
-</description>
-        <pubDate>Mon, 07 Dec 2026 01:14:46 GMT</pubDate>
-        <guid isPermaLink="false">activity_192942911</guid>
+        <pubDate>Tue, 08 Dec 2026 09:57:15 GMT</pubDate>
+        <guid isPermaLink="false">activity_193000399</guid>
     </item>
 </channel>
 </rss>
