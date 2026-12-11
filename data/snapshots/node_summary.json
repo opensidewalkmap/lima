@@ -1,31 +1,31 @@
 {
     "schema_version": 1,
     "node_name": "Lima",
-    "generated_at": "2026-12-09T22:53:13.007175+00:00",
+    "generated_at": "2026-12-11T00:59:53.892610+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
-            "total": 72769,
-            "known": 72769,
+            "total": 72788,
+            "known": 72788,
             "unknown": 0,
             "unknownPercent": 0.0,
             "knownCategoryCount": 8,
             "categories": [
                 {
                     "value": "main_footways",
-                    "count": 36674,
-                    "percent": 50.4,
+                    "count": 36691,
+                    "percent": 50.41,
                     "color": "#299077"
                 },
                 {
                     "value": "sidewalks",
                     "count": 19660,
-                    "percent": 27.02,
+                    "percent": 27.01,
                     "color": "steelblue"
                 },
                 {
                     "value": "stairways",
-                    "count": 6596,
+                    "count": 6598,
                     "percent": 9.06,
                     "color": "#8a7e2f"
                 },
@@ -62,21 +62,21 @@
             ],
             "dominant": {
                 "value": "main_footways",
-                "count": 36674,
-                "percent": 50.4,
+                "count": 36691,
+                "percent": 50.41,
                 "color": "#299077"
             },
-            "shannonEntropy": 1.354166,
-            "effectiveDiversity": 3.873529,
-            "lengthFeatureCount": 71172,
-            "totalLengthKm": 4839.868763,
+            "shannonEntropy": 1.354039,
+            "effectiveDiversity": 3.873035,
+            "lengthFeatureCount": 71191,
+            "totalLengthKm": 4841.534754,
             "unknownLengthKm": 0.0,
             "lengthKmByCategory": {
-                "main_footways": 2116.872432,
-                "sidewalks": 1438.926003,
-                "stairways": 359.169553,
+                "main_footways": 2118.408844,
+                "sidewalks": 1438.937762,
+                "stairways": 359.279511,
                 "crossings": 59.155446,
-                "potential_footways": 810.910726,
+                "potential_footways": 810.918588,
                 "pedestrian_areas": 0.0,
                 "kerbs": 0.0,
                 "informal_footways": 54.834603
@@ -378,8 +378,8 @@
             "shannonEntropy": 0.526964,
             "effectiveDiversity": 1.693782,
             "lengthFeatureCount": 19660,
-            "totalLengthKm": 1438.926003,
-            "unknownLengthKm": 1099.153053,
+            "totalLengthKm": 1438.937762,
+            "unknownLengthKm": 1099.164813,
             "lengthKmByCategory": {
                 "concrete": 313.893893,
                 "paving_stones": 7.901753,
@@ -453,8 +453,8 @@
             "shannonEntropy": 1.274721,
             "effectiveDiversity": 3.577705,
             "lengthFeatureCount": 19660,
-            "totalLengthKm": 1438.926003,
-            "unknownLengthKm": 1435.774609,
+            "totalLengthKm": 1438.937762,
+            "unknownLengthKm": 1435.786369,
             "lengthKmByCategory": {
                 "excellent": 0.872638,
                 "intermediate": 0.213704,
@@ -496,8 +496,8 @@
             "shannonEntropy": -0.0,
             "effectiveDiversity": 1.0,
             "lengthFeatureCount": 19660,
-            "totalLengthKm": 1438.926003,
-            "unknownLengthKm": 1438.920823,
+            "totalLengthKm": 1438.937762,
+            "unknownLengthKm": 1438.932582,
             "lengthKmByCategory": {
                 "no": 0.00518
             },
@@ -542,8 +542,8 @@
             "shannonEntropy": 0.408018,
             "effectiveDiversity": 1.503835,
             "lengthFeatureCount": 19660,
-            "totalLengthKm": 1438.926003,
-            "unknownLengthKm": 1373.964504,
+            "totalLengthKm": 1438.937762,
+            "unknownLengthKm": 1373.976263,
             "lengthKmByCategory": {
                 "yes": 55.646958,
                 "no": 9.314541
@@ -635,8 +635,8 @@
             "shannonEntropy": 0.974315,
             "effectiveDiversity": 2.649351,
             "lengthFeatureCount": 19660,
-            "totalLengthKm": 1438.926003,
-            "unknownLengthKm": 1436.938914,
+            "totalLengthKm": 1438.937762,
+            "unknownLengthKm": 1436.950674,
             "lengthKmByCategory": {
                 "yes": 1.18156,
                 "limited": 0.593549,
@@ -655,56 +655,56 @@
         },
         "age": {
             "kind": "numeric",
-            "total": 72769,
+            "total": 72788,
             "known": 72766,
-            "unknown": 3,
-            "unknownPercent": 0.0,
+            "unknown": 22,
+            "unknownPercent": 0.03,
             "invalid": 0,
-            "min": 0.019165,
-            "max": 22.332649,
-            "mean": 4.805898,
-            "median": 4.399726,
+            "min": 0.024641,
+            "max": 22.338125,
+            "mean": 4.811374,
+            "median": 4.405202,
             "bins": [
                 {
                     "label": "0–<2",
                     "lower": 0.0,
                     "upper": 2.0,
-                    "count": 11969,
+                    "count": 11859,
                     "color": "#90d743"
                 },
                 {
                     "label": "2–<4",
                     "lower": 2.0,
                     "upper": 4.0,
-                    "count": 19537,
+                    "count": 19640,
                     "color": "#35b779"
                 },
                 {
                     "label": "4–<6",
                     "lower": 4.0,
                     "upper": 6.0,
-                    "count": 18339,
+                    "count": 18259,
                     "color": "#21918c"
                 },
                 {
                     "label": "6–<8",
                     "lower": 6.0,
                     "upper": 8.0,
-                    "count": 11012,
+                    "count": 11056,
                     "color": "#31688e"
                 },
                 {
                     "label": "8–<10",
                     "lower": 8.0,
                     "upper": 10.0,
-                    "count": 8108,
+                    "count": 8065,
                     "color": "#443983"
                 },
                 {
                     "label": "10+",
                     "lower": 10.0,
                     "upper": null,
-                    "count": 3801,
+                    "count": 3887,
                     "color": "#440154"
                 }
             ],
@@ -735,10 +735,10 @@
         },
         "n_revs": {
             "kind": "numeric",
-            "total": 72769,
+            "total": 72788,
             "known": 72742,
-            "unknown": 3,
-            "unknownPercent": 0.0,
+            "unknown": 22,
+            "unknownPercent": 0.03,
             "invalid": 24,
             "min": 1.0,
             "max": 41.0,

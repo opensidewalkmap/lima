@@ -1,9 +1,3 @@
 {
-    "provider": "geofabrik_pbf",
-    "region": "peru",
-    "source_url": "https://download.geofabrik.de/south-america/peru/peru-latest.osm.pbf",
-    "snapshot_timestamp": "2026-12-08T21:21:32Z",
-    "acquired_at": "2026-12-09T23:12:22Z",
-    "sha256": "85ea43e452ad7dbaf00aacffeef2fe4b0110369af0f80f6a0f85be248f218564",
-    "cache_hit": false
+    "provider": "overpass"
 }

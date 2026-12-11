@@ -2,8 +2,8 @@
   "schema_version": 1,
   "build_contract": 1,
   "node": "Lima",
-  "generated_at": "2026-12-09T23:47:55Z",
-  "mode": "rebuild",
+  "generated_at": "2026-12-11T01:42:12Z",
+  "mode": "generate",
   "core": {
     "repository": "kauevestena/oswm_codebase",
     "sha": "35fe15b84b47bcaf8c306c1876087edf5f453aad"
