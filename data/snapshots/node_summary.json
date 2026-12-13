@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "node_name": "Lima",
-    "generated_at": "2026-12-12T01:03:31.587673+00:00",
+    "generated_at": "2026-12-13T23:14:30.811332+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
@@ -660,51 +660,51 @@
             "unknown": 24,
             "unknownPercent": 0.03,
             "invalid": 0,
-            "min": 0.027379,
-            "max": 22.340862,
-            "mean": 4.816082,
-            "median": 4.40794,
+            "min": 0.030116,
+            "max": 22.3436,
+            "mean": 4.818819,
+            "median": 4.410678,
             "bins": [
                 {
                     "label": "0–<2",
                     "lower": 0.0,
                     "upper": 2.0,
-                    "count": 11834,
+                    "count": 11722,
                     "color": "#90d743"
                 },
                 {
                     "label": "2–<4",
                     "lower": 2.0,
                     "upper": 4.0,
-                    "count": 19654,
+                    "count": 19612,
                     "color": "#35b779"
                 },
                 {
                     "label": "4–<6",
                     "lower": 4.0,
                     "upper": 6.0,
-                    "count": 18256,
+                    "count": 18399,
                     "color": "#21918c"
                 },
                 {
                     "label": "6–<8",
                     "lower": 6.0,
                     "upper": 8.0,
-                    "count": 11096,
+                    "count": 11106,
                     "color": "#31688e"
                 },
                 {
                     "label": "8–<10",
                     "lower": 8.0,
                     "upper": 10.0,
-                    "count": 8077,
+                    "count": 8068,
                     "color": "#443983"
                 },
                 {
                     "label": "10+",
                     "lower": 10.0,
                     "upper": null,
-                    "count": 3947,
+                    "count": 3957,
                     "color": "#440154"
                 }
             ],
