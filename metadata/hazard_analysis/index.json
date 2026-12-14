@@ -70,17 +70,17 @@
     "geometry": "https://opensidewalkmap.github.io/lima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-13T23:33:08+00:00",
+    "updated": "2026-12-14T00:03:17+00:00",
     "node_registry": {
       "Data Fetching": "2026-12-12T01:00:40Z",
-      "Versioning Data": "2026-12-06T17:49:30Z",
-      "Data Pre-Processing": "2026-12-13T23:12:27Z",
-      "Data Quality Tool": "2026-12-13T23:14:46Z",
+      "Versioning Data": "2026-12-13T23:59:01Z",
+      "Data Pre-Processing": "2026-12-13T23:59:08Z",
+      "Data Quality Tool": "2026-12-13T23:59:19Z",
       "Completeness Analysis": "2026-12-13T23:32:56Z",
-      "Statistical Charts": "2026-12-13T23:33:08Z",
-      "OSWM Codebase Revision": "35fe15b84b47bcaf8c306c1876087edf5f453aad",
-      "Pipeline Success": "2026-12-12T01:44:31Z",
-      "Wiki check for keys": "2026-12-06T17:52:28Z"
+      "Statistical Charts": "2026-12-13T23:59:26Z",
+      "OSWM Codebase Revision": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
+      "Pipeline Success": "2026-12-13T23:50:30Z",
+      "Wiki check for keys": "2026-12-14T00:03:17Z"
     }
   },
   "lineage": {
@@ -103,7 +103,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-13T23:33:08+00:00",
+    "generated_at": "2026-12-14T00:03:17+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
@@ -115,18 +115,6 @@
   "assets": [
     {
       "title": "Features Blind",
-      "resource": "https://opensidewalkmap.github.io/lima/data/hazard_analysis/features_blind.geojson",
-      "metadata": "https://opensidewalkmap.github.io/lima/metadata/hazard_analysis/features_blind.geojson.metadata.json",
-      "media_type": "application/geo+json",
-      "format": "GeoJSON",
-      "byte_size": 70082081,
-      "checksum": {
-        "algorithm": "SHA-256",
-        "value": "5b7d91a0d425c26490cd5387c17532d3a3ccb83577039f0e91080704dce8f64f"
-      }
-    },
-    {
-      "title": "Features Blind",
       "resource": "https://opensidewalkmap.github.io/lima/data/hazard_analysis/features_blind.parquet",
       "metadata": "https://opensidewalkmap.github.io/lima/metadata/hazard_analysis/features_blind.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
@@ -135,18 +123,6 @@
       "checksum": {
         "algorithm": "SHA-256",
         "value": "5bb0418187a89f1dc986e42be3e98c89647625d2454222164d7a21981a5e24d8"
-      }
-    },
-    {
-      "title": "Features Elderly",
-      "resource": "https://opensidewalkmap.github.io/lima/data/hazard_analysis/features_elderly.geojson",
-      "metadata": "https://opensidewalkmap.github.io/lima/metadata/hazard_analysis/features_elderly.geojson.metadata.json",
-      "media_type": "application/geo+json",
-      "format": "GeoJSON",
-      "byte_size": 70478833,
-      "checksum": {
-        "algorithm": "SHA-256",
-        "value": "80d0b80ba1222191b469b4b3ef7ec291119d5054877e83da0ce6d7169c0aadd2"
       }
     },
     {
@@ -163,18 +139,6 @@
     },
     {
       "title": "Features Pedestrian",
-      "resource": "https://opensidewalkmap.github.io/lima/data/hazard_analysis/features_pedestrian.geojson",
-      "metadata": "https://opensidewalkmap.github.io/lima/metadata/hazard_analysis/features_pedestrian.geojson.metadata.json",
-      "media_type": "application/geo+json",
-      "format": "GeoJSON",
-      "byte_size": 70145440,
-      "checksum": {
-        "algorithm": "SHA-256",
-        "value": "40429ffc549dfa18fd5ca3235b6484d62f244aa5b10858f7de35295ebd71c56e"
-      }
-    },
-    {
-      "title": "Features Pedestrian",
       "resource": "https://opensidewalkmap.github.io/lima/data/hazard_analysis/features_pedestrian.parquet",
       "metadata": "https://opensidewalkmap.github.io/lima/metadata/hazard_analysis/features_pedestrian.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
@@ -183,18 +147,6 @@
       "checksum": {
         "algorithm": "SHA-256",
         "value": "c8b83371fdf782358ff68fd6aa78108b8eab92029ab40c84c2ad67fcc6d0d20c"
-      }
-    },
-    {
-      "title": "Features Wheelchair",
-      "resource": "https://opensidewalkmap.github.io/lima/data/hazard_analysis/features_wheelchair.geojson",
-      "metadata": "https://opensidewalkmap.github.io/lima/metadata/hazard_analysis/features_wheelchair.geojson.metadata.json",
-      "media_type": "application/geo+json",
-      "format": "GeoJSON",
-      "byte_size": 70592678,
-      "checksum": {
-        "algorithm": "SHA-256",
-        "value": "cbf8d3ec767125c613f36634e9ad7fdc2b79b17a17374b3116eb0c3ca427d1a0"
       }
     },
     {
