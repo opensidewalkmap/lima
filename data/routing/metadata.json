@@ -1,6 +1,6 @@
 {
   "analytical_network": {
-    "byte_size": 7300711,
+    "byte_size": 7300693,
     "feature_count": 71354,
     "filename": "network.parquet",
     "format": "GeoParquet"
@@ -12,8 +12,8 @@
       -76.6585878,
       -11.7325748
     ],
-    "byte_size": 21054236,
-    "cell_membership_count": 305654,
+    "byte_size": 21054220,
+    "cell_membership_count": 305650,
     "directed_edge_count": 583520,
     "filename": "network.oswmg",
     "grid_cols": 130,
@@ -28,7 +28,7 @@
     ],
     "schema_version": 2,
     "segment_count": 291760,
-    "sha256": "188b431e739c4d9d58fc46c8ecd985397cda1002bf9ed5a394fbca002e0af399",
+    "sha256": "541975c54e876614784669edf90987f58eae9c6b9857be8bf34abafbab6d0491",
     "spatial_index": "uniform_grid",
     "topology_tolerance": 1e-05
   },
@@ -40,7 +40,7 @@
   },
   "elevation_provider_fingerprint": "a4a4bc7ab35d623e",
   "feature_count": 71354,
-  "generated_at": "2026-12-13T23:35:04.587894+00:00",
+  "generated_at": "2026-12-15T04:45:09.784524+00:00",
   "profile_audit": {
     "blind": {
       "grade_bands": {

@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "node_name": "Lima",
-    "generated_at": "2026-12-13T23:14:30.811332+00:00",
+    "generated_at": "2026-12-15T04:24:01.485592+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
@@ -69,10 +69,10 @@
             "shannonEntropy": 1.355161,
             "effectiveDiversity": 3.877385,
             "lengthFeatureCount": 71291,
-            "totalLengthKm": 4894.083283,
+            "totalLengthKm": 4893.55588,
             "unknownLengthKm": 0.0,
             "lengthKmByCategory": {
-                "main_footways": 2124.587935,
+                "main_footways": 2124.060532,
                 "sidewalks": 1440.282712,
                 "stairways": 360.729356,
                 "crossings": 59.155446,
@@ -656,55 +656,55 @@
         "age": {
             "kind": "numeric",
             "total": 72888,
-            "known": 72864,
-            "unknown": 24,
-            "unknownPercent": 0.03,
+            "known": 72888,
+            "unknown": 0,
+            "unknownPercent": 0.0,
             "invalid": 0,
-            "min": 0.030116,
-            "max": 22.3436,
-            "mean": 4.818819,
-            "median": 4.410678,
+            "min": 0.010951,
+            "max": 22.349076,
+            "mean": 4.822539,
+            "median": 4.416153,
             "bins": [
                 {
                     "label": "0–<2",
                     "lower": 0.0,
                     "upper": 2.0,
-                    "count": 11722,
+                    "count": 11716,
                     "color": "#90d743"
                 },
                 {
                     "label": "2–<4",
                     "lower": 2.0,
                     "upper": 4.0,
-                    "count": 19612,
+                    "count": 19507,
                     "color": "#35b779"
                 },
                 {
                     "label": "4–<6",
                     "lower": 4.0,
                     "upper": 6.0,
-                    "count": 18399,
+                    "count": 18529,
                     "color": "#21918c"
                 },
                 {
                     "label": "6–<8",
                     "lower": 6.0,
                     "upper": 8.0,
-                    "count": 11106,
+                    "count": 11081,
                     "color": "#31688e"
                 },
                 {
                     "label": "8–<10",
                     "lower": 8.0,
                     "upper": 10.0,
-                    "count": 8068,
+                    "count": 8053,
                     "color": "#443983"
                 },
                 {
                     "label": "10+",
                     "lower": 10.0,
                     "upper": null,
-                    "count": 3957,
+                    "count": 4002,
                     "color": "#440154"
                 }
             ],
@@ -736,27 +736,27 @@
         "n_revs": {
             "kind": "numeric",
             "total": 72888,
-            "known": 72840,
-            "unknown": 24,
-            "unknownPercent": 0.03,
+            "known": 72864,
+            "unknown": 0,
+            "unknownPercent": 0.0,
             "invalid": 24,
             "min": 1.0,
             "max": 41.0,
-            "mean": 1.797007,
+            "mean": 1.79695,
             "median": 1.0,
             "bins": [
                 {
                     "label": "0–<5",
                     "lower": 0.0,
                     "upper": 5.0,
-                    "count": 69139,
+                    "count": 69161,
                     "color": "#1d1147"
                 },
                 {
                     "label": "5–<10",
                     "lower": 5.0,
                     "upper": 10.0,
-                    "count": 3263,
+                    "count": 3265,
                     "color": "#51127c"
                 },
                 {
