@@ -2,11 +2,9 @@ name: data_daily_updating
 
 on:
   push:
-    branches: [main]
+    branches: ["pilot/geofabrik-cutover-validation"]
     paths:
       - ".github/workflows/data_daily_updating.yml"
-  schedule:
-    - cron: "47 7 * * *"
   workflow_dispatch:
     inputs:
       force_regeneration:
@@ -20,7 +18,7 @@ permissions:
   actions: write
 
 concurrency:
-  group: oswm-node-writer-${{ github.repository }}
+  group: oswm-node-geofabrik-historical-canary-${{ github.repository }}
   cancel-in-progress: false
 
 jobs:
@@ -32,4 +30,6 @@ jobs:
     with:
       mode: daily
       core_ref: main
+      replication_node: lima
+      dry_run: true
       force_regeneration: ${{ github.event_name == 'push' || inputs.force_regeneration || false }}
