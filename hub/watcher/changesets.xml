@@ -4,22 +4,22 @@
     <title>OSWM Watcher Changeset Activity - Lima</title>
     <link>https://opensidewalkmap.github.io/lima/hub/watcher/index.html</link>
     <description>OSM changeset activity monitoring and deletion watch for OpenSidewalkMap interest features in Lima.</description>
-    <lastBuildDate>Tue, 15 Dec 2026 05:06:02 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:17:17 GMT</lastBuildDate>
     <item>
-        <title>[Activity] OSM Changeset 193268778 by Shel_Sri (0 additions, 1 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/193268778</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193268778&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Shel_Sri&quot;&gt;Shel_Sri&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Fixed intersecting highways by adjusting the alignment of highway #tomtom #tt_mapfeedback #maproulette&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193310653 by GonzalitoPot (0 additions, 2 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193310653</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193310653&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/GonzalitoPot&quot;&gt;GonzalitoPot&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Actualización en el trazo de ríos/canales. y sitios de recreación pública.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
     &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 2&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193268778&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193268778&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193310653&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193310653&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Mon, 14 Dec 2026 08:44:07 GMT</pubDate>
-        <guid isPermaLink="false">activity_193268778</guid>
+        <pubDate>Tue, 15 Dec 2026 04:27:41 GMT</pubDate>
+        <guid isPermaLink="false">activity_193310653</guid>
     </item>
 </channel>
 </rss>

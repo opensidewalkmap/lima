@@ -1,15 +1,15 @@
 [
     {
-        "id": 193268778,
-        "user": "Shel_Sri",
-        "uid": 15008590,
-        "comment": "Fixed intersecting highways by adjusting the alignment of highway #tomtom #tt_mapfeedback #maproulette",
-        "created_at": "2026-12-14T08:44:07Z",
-        "changeset_changes_count": 5,
-        "oswm_changes_count": 1,
-        "changes_count": 5,
+        "id": 193310653,
+        "user": "GonzalitoPot",
+        "uid": 24865972,
+        "comment": "Actualización en el trazo de ríos/canales. y sitios de recreación pública.",
+        "created_at": "2026-12-15T04:27:41Z",
+        "changeset_changes_count": 100,
+        "oswm_changes_count": 2,
+        "changes_count": 100,
         "additions": 0,
-        "modifications": 1,
+        "modifications": 2,
         "deletions": 0
     }
 ]
