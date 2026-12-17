@@ -34,16 +34,16 @@
   ],
   "spatial": null,
   "temporal": {
-    "updated": "2026-12-16T04:00:02+00:00",
+    "updated": "2026-12-17T15:00:48+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-16T03:27:18Z",
+      "Data Fetching": "2026-12-16T21:21:18Z",
       "Versioning Data": "2026-12-13T23:59:01Z",
-      "Data Pre-Processing": "2026-12-16T03:27:24Z",
-      "Data Quality Tool": "2026-12-16T03:29:39Z",
-      "Completeness Analysis": "2026-12-16T03:59:50Z",
-      "Statistical Charts": "2026-12-16T04:00:02Z",
+      "Data Pre-Processing": "2026-12-17T14:54:59Z",
+      "Data Quality Tool": "2026-12-17T14:58:09Z",
+      "Completeness Analysis": "2026-12-17T15:00:34Z",
+      "Statistical Charts": "2026-12-17T15:00:48Z",
       "OSWM Codebase Revision": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
-      "Pipeline Success": "2026-12-15T05:06:02Z",
+      "Pipeline Success": "2026-12-16T04:17:17Z",
       "Wiki check for keys": "2026-12-14T00:03:17Z"
     }
   },
@@ -66,11 +66,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-16T04:00:02+00:00",
+    "generated_at": "2026-12-17T15:00:48+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
-      "commit_date": "2026-12-13T12:31:45-03:00"
+      "commit": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
+      "commit_date": "2026-12-16T10:06:26-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -81,10 +81,10 @@
     "download_url": "https://opensidewalkmap.github.io/lima/data/processed/roads_for_completeness.parquet.source.json",
     "media_type": "application/json",
     "format": "JSON",
-    "byte_size": 346,
+    "byte_size": 323,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "8ad0c23a1930b71a5714a06495a49327c7bcb00532e7376c7424c94839643689"
+      "value": "c4948ede0a0e2144cae75b2e467619641a76e7fa10b49206c1e76a20625cfbb6"
     }
   },
   "links": [
