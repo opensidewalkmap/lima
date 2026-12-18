@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "node_name": "Lima",
-    "generated_at": "2026-12-17T14:57:49.574393+00:00",
+    "generated_at": "2026-12-18T19:25:16.327766+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
@@ -69,14 +69,14 @@
             "shannonEntropy": 1.35517,
             "effectiveDiversity": 3.87742,
             "lengthFeatureCount": 71290,
-            "totalLengthKm": 4893.542807,
+            "totalLengthKm": 4893.519648,
             "unknownLengthKm": 0.0,
             "lengthKmByCategory": {
-                "main_footways": 2124.047459,
+                "main_footways": 2124.019432,
                 "sidewalks": 1440.282712,
                 "stairways": 360.729356,
                 "crossings": 59.155446,
-                "potential_footways": 853.085563,
+                "potential_footways": 853.09043,
                 "pedestrian_areas": 0.0,
                 "kerbs": 0.0,
                 "informal_footways": 56.242272
@@ -660,51 +660,51 @@
             "unknown": 0,
             "unknownPercent": 0.0,
             "invalid": 0,
-            "min": 0.016427,
-            "max": 22.354552,
-            "mean": 4.828015,
-            "median": 4.421629,
+            "min": 0.019165,
+            "max": 22.35729,
+            "mean": 4.830752,
+            "median": 4.424367,
             "bins": [
                 {
                     "label": "0–<2",
                     "lower": 0.0,
                     "upper": 2.0,
-                    "count": 11716,
+                    "count": 11707,
                     "color": "#90d743"
                 },
                 {
                     "label": "2–<4",
                     "lower": 2.0,
                     "upper": 4.0,
-                    "count": 19419,
+                    "count": 19428,
                     "color": "#35b779"
                 },
                 {
                     "label": "4–<6",
                     "lower": 4.0,
                     "upper": 6.0,
-                    "count": 18545,
+                    "count": 18398,
                     "color": "#21918c"
                 },
                 {
                     "label": "6–<8",
                     "lower": 6.0,
                     "upper": 8.0,
-                    "count": 11130,
+                    "count": 11276,
                     "color": "#31688e"
                 },
                 {
                     "label": "8–<10",
                     "lower": 8.0,
                     "upper": 10.0,
-                    "count": 8062,
+                    "count": 8053,
                     "color": "#443983"
                 },
                 {
                     "label": "10+",
                     "lower": 10.0,
                     "upper": null,
-                    "count": 4015,
+                    "count": 4025,
                     "color": "#440154"
                 }
             ],
