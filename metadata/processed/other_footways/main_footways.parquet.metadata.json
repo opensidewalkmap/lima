@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/lima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-18T19:28:31+00:00",
+    "updated": "2026-12-19T13:47:16+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-17T21:20:51Z",
+      "Data Fetching": "2026-12-18T21:21:19Z",
       "Versioning Data": "2026-12-13T23:59:01Z",
-      "Data Pre-Processing": "2026-12-18T19:21:34Z",
-      "Data Quality Tool": "2026-12-18T19:25:36Z",
-      "Completeness Analysis": "2026-12-18T19:28:18Z",
-      "Statistical Charts": "2026-12-18T19:28:31Z",
-      "OSWM Codebase Revision": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
-      "Pipeline Success": "2026-12-17T15:11:30Z",
+      "Data Pre-Processing": "2026-12-19T13:41:02Z",
+      "Data Quality Tool": "2026-12-19T13:44:34Z",
+      "Completeness Analysis": "2026-12-19T13:47:00Z",
+      "Statistical Charts": "2026-12-19T13:47:16Z",
+      "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
+      "Pipeline Success": "2026-12-18T19:38:57Z",
       "Wiki check for keys": "2026-12-14T00:03:17Z"
     }
   },
@@ -102,7 +102,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-18T19:28:31+00:00",
+    "generated_at": "2026-12-19T13:47:16+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
@@ -117,10 +117,10 @@
     "download_url": "https://opensidewalkmap.github.io/lima/data/processed/other_footways/main_footways.parquet",
     "media_type": "application/vnd.apache.parquet",
     "format": "GeoParquet",
-    "byte_size": 3149075,
+    "byte_size": 3150543,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "8c78708f3135e41c4da44d7d764d070b3c6c631ea8d1b491513a7a85bc8917ee"
+      "value": "1065c38a8119712dd8db4b22c119f4ca53008105f78a36a4793e79a252da7dce"
     }
   },
   "links": [

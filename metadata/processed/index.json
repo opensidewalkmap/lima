@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/lima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-18T19:28:31+00:00",
+    "updated": "2026-12-19T13:47:16+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-17T21:20:51Z",
+      "Data Fetching": "2026-12-18T21:21:19Z",
       "Versioning Data": "2026-12-13T23:59:01Z",
-      "Data Pre-Processing": "2026-12-18T19:21:34Z",
-      "Data Quality Tool": "2026-12-18T19:25:36Z",
-      "Completeness Analysis": "2026-12-18T19:28:18Z",
-      "Statistical Charts": "2026-12-18T19:28:31Z",
-      "OSWM Codebase Revision": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
-      "Pipeline Success": "2026-12-17T15:11:30Z",
+      "Data Pre-Processing": "2026-12-19T13:41:02Z",
+      "Data Quality Tool": "2026-12-19T13:44:34Z",
+      "Completeness Analysis": "2026-12-19T13:47:00Z",
+      "Statistical Charts": "2026-12-19T13:47:16Z",
+      "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
+      "Pipeline Success": "2026-12-18T19:38:57Z",
       "Wiki check for keys": "2026-12-14T00:03:17Z"
     }
   },
@@ -102,7 +102,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-18T19:28:31+00:00",
+    "generated_at": "2026-12-19T13:47:16+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
@@ -118,10 +118,10 @@
       "metadata": "https://opensidewalkmap.github.io/lima/metadata/processed/crossings.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 288142,
+      "byte_size": 287782,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "b37da5ccdfcfef74453c8cb915aae4018c823a3ae1b0a40c1bcd50cc1f77aeff"
+        "value": "73c9f3a5e8b9301655249aac190af9838c00f68208d49cad9d91459f37080e54"
       }
     },
     {
@@ -133,7 +133,7 @@
       "byte_size": 45777,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "497de2aa90ad202fbb5e3092adbae0631063196565e9e17ab21484223788074d"
+        "value": "e0ba760d784ead24783a974844b20a2d4f83eb8845d0d586d5df6c85a3113dac"
       }
     },
     {
@@ -142,10 +142,10 @@
       "metadata": "https://opensidewalkmap.github.io/lima/metadata/processed/other_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 4473017,
+      "byte_size": 4469654,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "3ab957ce4e5b08eb5730623b3db1471848255733968b4d6ad58581e08aacd2f8"
+        "value": "fb64c04daa1b1abd67076cf9f83069451a4228d6dbb28e52fb5c7a2f23402cd5"
       }
     },
     {
@@ -154,10 +154,10 @@
       "metadata": "https://opensidewalkmap.github.io/lima/metadata/processed/roads_for_completeness.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 11300349,
+      "byte_size": 11315250,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "8f7785bdfc5f51efc7b7145dcc871bc769786671d84e6810ccb38af5c521e6b1"
+        "value": "7e667762c0cf241cf825cc0c893d09d0ac6cfa5cd37ea355268c0a469bc6b2b0"
       }
     },
     {
@@ -169,7 +169,7 @@
       "byte_size": 323,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "baedbf8f036665f005ad9474c5cf0f07590c0207ea0ca20fd24eefdb8fc88198"
+        "value": "d6b1d708982b85b47d878632de9942d6cc7a63acdffb318d250e2cc2dcd38b40"
       }
     },
     {
@@ -178,10 +178,10 @@
       "metadata": "https://opensidewalkmap.github.io/lima/metadata/processed/sidewalks.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 1714273,
+      "byte_size": 1713292,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "f83928a55faca5a043d878317f3c277d5550646dc5d1140099377672c7c75521"
+        "value": "709857e0442488d84e792c69374e4096f5f381c7e93edf44d5a5be1790db6a37"
       }
     }
   ],
