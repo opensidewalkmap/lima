@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/lima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-19T13:47:16+00:00",
+    "updated": "2026-12-20T14:06:51+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-18T21:21:19Z",
+      "Data Fetching": "2026-12-19T21:20:56Z",
       "Versioning Data": "2026-12-13T23:59:01Z",
-      "Data Pre-Processing": "2026-12-19T13:41:02Z",
-      "Data Quality Tool": "2026-12-19T13:44:34Z",
-      "Completeness Analysis": "2026-12-19T13:47:00Z",
-      "Statistical Charts": "2026-12-19T13:47:16Z",
+      "Data Pre-Processing": "2026-12-20T13:59:24Z",
+      "Data Quality Tool": "2026-12-20T14:03:22Z",
+      "Completeness Analysis": "2026-12-20T14:06:34Z",
+      "Statistical Charts": "2026-12-20T14:06:51Z",
       "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "Pipeline Success": "2026-12-18T19:38:57Z",
+      "Pipeline Success": "2026-12-19T13:57:23Z",
       "Wiki check for keys": "2026-12-14T00:03:17Z"
     }
   },
@@ -101,7 +101,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-19T13:47:16+00:00",
+    "generated_at": "2026-12-20T14:06:51+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
@@ -116,10 +116,10 @@
     "download_url": "https://opensidewalkmap.github.io/lima/data/tiles/pedestrian_areas.pmtiles",
     "media_type": "application/vnd.pmtiles",
     "format": "PMTiles",
-    "byte_size": 6780987,
+    "byte_size": 6781038,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "f39ce6c5decad49b09e3692f768ed02fd529f7f7a8f6017d3ed06f698edf123c"
+      "value": "0aca69d355f6712d47ce4f305a52ac0a804643de97ae88db0a73b0b0ef97cbcb"
     }
   },
   "links": [

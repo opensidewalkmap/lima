@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "node_name": "Lima",
-    "generated_at": "2026-12-19T13:44:17.560070+00:00",
+    "generated_at": "2026-12-20T14:02:55.052602+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
@@ -660,30 +660,30 @@
             "unknown": 0,
             "unknownPercent": 0.0,
             "invalid": 0,
-            "min": 0.021903,
-            "max": 22.360027,
-            "mean": 4.83349,
-            "median": 4.427105,
+            "min": 0.024641,
+            "max": 22.362765,
+            "mean": 4.836228,
+            "median": 4.429843,
             "bins": [
                 {
                     "label": "0–<2",
                     "lower": 0.0,
                     "upper": 2.0,
-                    "count": 11569,
+                    "count": 11561,
                     "color": "#90d743"
                 },
                 {
                     "label": "2–<4",
                     "lower": 2.0,
                     "upper": 4.0,
-                    "count": 19566,
+                    "count": 19525,
                     "color": "#35b779"
                 },
                 {
                     "label": "4–<6",
                     "lower": 4.0,
                     "upper": 6.0,
-                    "count": 18396,
+                    "count": 18445,
                     "color": "#21918c"
                 },
                 {
