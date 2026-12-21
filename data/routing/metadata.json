@@ -1,7 +1,7 @@
 {
   "analytical_network": {
-    "byte_size": 7300772,
-    "feature_count": 71353,
+    "byte_size": 7275083,
+    "feature_count": 71239,
     "filename": "network.parquet",
     "format": "GeoParquet"
   },
@@ -34,20 +34,20 @@
   },
   "edge_kind_counts": {
     "crossing": 4019,
-    "footway": 41047,
-    "sidewalk": 19672,
-    "stairs": 6615
+    "footway": 40962,
+    "sidewalk": 19660,
+    "stairs": 6598
   },
   "elevation_provider_fingerprint": "a4a4bc7ab35d623e",
-  "feature_count": 71353,
-  "generated_at": "2026-12-20T14:10:30.031778+00:00",
+  "feature_count": 71239,
+  "generated_at": "2026-12-21T17:26:48.811466+00:00",
   "profile_audit": {
     "blind": {
       "grade_bands": {
         "0": 1,
         "1-19": 61,
         "20-39": 4222,
-        "40-59": 65743,
+        "40-59": 65629,
         "60-79": 1318,
         "80-100": 8
       },
@@ -56,10 +56,10 @@
       "minimum_grade": 0,
       "most_common_limiting_factors": {
         "barrier": 1,
-        "incline": 6906,
+        "incline": 6877,
         "lighting": 186,
-        "smoothness": 11839,
-        "surface": 48373,
+        "smoothness": 11830,
+        "surface": 48297,
         "tactile_paving": 4019,
         "width": 29
       }
@@ -67,44 +67,44 @@
     "elderly": {
       "grade_bands": {
         "0": 2,
-        "1-19": 10162,
-        "20-39": 2991,
-        "40-59": 57953,
+        "1-19": 10127,
+        "20-39": 2985,
+        "40-59": 57880,
         "60-79": 245,
         "80-100": 0
       },
       "maximum_grade": 72,
-      "mean_grade": 42.72,
+      "mean_grade": 42.73,
       "minimum_grade": 0,
       "most_common_limiting_factors": {
         "barrier": 1,
         "crossing": 1980,
-        "incline": 10064,
+        "incline": 10029,
         "kerb": 1595,
-        "smoothness": 11568,
-        "surface": 46108,
+        "smoothness": 11559,
+        "surface": 46038,
         "width": 37
       }
     },
     "wheelchair": {
       "grade_bands": {
-        "0": 6709,
-        "1-19": 3468,
-        "20-39": 3747,
-        "40-59": 57426,
+        "0": 6692,
+        "1-19": 3450,
+        "20-39": 3737,
+        "40-59": 57357,
         "60-79": 3,
         "80-100": 0
       },
       "maximum_grade": 61,
-      "mean_grade": 37.36,
+      "mean_grade": 37.37,
       "minimum_grade": 0,
       "most_common_limiting_factors": {
-        "barrier": 6624,
+        "barrier": 6607,
         "crossing": 202,
-        "incline": 6196,
+        "incline": 6172,
         "kerb": 3328,
-        "smoothness": 11351,
-        "surface": 43618,
+        "smoothness": 11342,
+        "surface": 43554,
         "width": 34
       }
     }
@@ -113,10 +113,10 @@
   "ruleset_version": "1.2.0",
   "schema_version": 1,
   "slope_source_counts": {
-    "copernicus_glo30": 68223,
-    "copernicus_glo90": 2147,
+    "copernicus_glo30": 68123,
+    "copernicus_glo90": 2138,
     "direct_osm_numeric": 19,
-    "missing": 964
+    "missing": 959
   },
   "warnings": [
     "Profile rules are provisional and require participatory calibration.",

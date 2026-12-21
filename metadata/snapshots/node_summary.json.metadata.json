@@ -34,14 +34,14 @@
   ],
   "spatial": null,
   "temporal": {
-    "updated": "2026-12-20T14:46:32+00:00",
+    "updated": "2026-12-21T17:24:11+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-19T21:20:56Z",
+      "Data Fetching": "2026-12-20T21:21:20Z",
       "Versioning Data": "2026-12-20T14:43:28Z",
-      "Data Pre-Processing": "2026-12-20T14:43:36Z",
-      "Data Quality Tool": "2026-12-20T14:43:52Z",
-      "Completeness Analysis": "2026-12-20T14:06:34Z",
-      "Statistical Charts": "2026-12-20T14:44:00Z",
+      "Data Pre-Processing": "2026-12-21T17:18:31Z",
+      "Data Quality Tool": "2026-12-21T17:21:34Z",
+      "Completeness Analysis": "2026-12-21T17:23:57Z",
+      "Statistical Charts": "2026-12-21T17:24:11Z",
       "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
       "Pipeline Success": "2026-12-20T14:20:11Z",
       "Wiki check for keys": "2026-12-20T14:46:32Z"
@@ -66,7 +66,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-20T14:46:32+00:00",
+    "generated_at": "2026-12-21T17:24:11+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
@@ -81,10 +81,10 @@
     "download_url": "https://opensidewalkmap.github.io/lima/data/snapshots/node_summary.json",
     "media_type": "application/json",
     "format": "JSON",
-    "byte_size": 27205,
+    "byte_size": 27206,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "8e3e2737b693390882a413e2d33b2a664e8d3aadea40be8f3e7f80483c0f0eba"
+      "value": "66765064b4e2090702724b597ab48e2adfeff20380bce4e9f8be0987881ac81e"
     }
   },
   "links": [

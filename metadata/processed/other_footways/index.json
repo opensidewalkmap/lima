@@ -70,14 +70,14 @@
     "geometry": "https://opensidewalkmap.github.io/lima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-20T14:46:32+00:00",
+    "updated": "2026-12-21T17:24:11+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-19T21:20:56Z",
+      "Data Fetching": "2026-12-20T21:21:20Z",
       "Versioning Data": "2026-12-20T14:43:28Z",
-      "Data Pre-Processing": "2026-12-20T14:43:36Z",
-      "Data Quality Tool": "2026-12-20T14:43:52Z",
-      "Completeness Analysis": "2026-12-20T14:06:34Z",
-      "Statistical Charts": "2026-12-20T14:44:00Z",
+      "Data Pre-Processing": "2026-12-21T17:18:31Z",
+      "Data Quality Tool": "2026-12-21T17:21:34Z",
+      "Completeness Analysis": "2026-12-21T17:23:57Z",
+      "Statistical Charts": "2026-12-21T17:24:11Z",
       "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
       "Pipeline Success": "2026-12-20T14:20:11Z",
       "Wiki check for keys": "2026-12-20T14:46:32Z"
@@ -102,7 +102,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-20T14:46:32+00:00",
+    "generated_at": "2026-12-21T17:24:11+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
@@ -118,10 +118,10 @@
       "metadata": "https://opensidewalkmap.github.io/lima/metadata/processed/other_footways/informal_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 144028,
+      "byte_size": 144026,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "754db1f74410e803ebcbfadf2cd9b5b0812cf411b09885a2625463dac1a26d2b"
+        "value": "e0c04db34039eaca247ca9e486a97e2b7353377e355038b639952a92fc8d2129"
       }
     },
     {
@@ -130,10 +130,10 @@
       "metadata": "https://opensidewalkmap.github.io/lima/metadata/processed/other_footways/main_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 3153608,
+      "byte_size": 3150347,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "0599f6b9a2a7e9e2372171d43571401f97e4fe0a087d708fcb2cbc8878ba4eae"
+        "value": "d12f40c20322de05c3b761449b7a706333df09e0fb41efad2010836d6ca31fd0"
       }
     },
     {
@@ -142,10 +142,10 @@
       "metadata": "https://opensidewalkmap.github.io/lima/metadata/processed/other_footways/pedestrian_areas.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 342571,
+      "byte_size": 342482,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "27355c61065d7ee0e8f083df831e1984c8b552f80df9ca2e8b7371cff42c8204"
+        "value": "7d4c2de34a0f1ad1a5d86419f52ccb48f37a6b10c32df8394685aae25a9cdf8e"
       }
     },
     {
@@ -154,10 +154,10 @@
       "metadata": "https://opensidewalkmap.github.io/lima/metadata/processed/other_footways/potential_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 943828,
+      "byte_size": 943836,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "b8fbd4be8ff3eaa01b2609674da7c59471420850e3ebf4795542c029bafac550"
+        "value": "29bb087983b524d7cdf809081703e688b7c90b55b046788b8a276b18344f9ed0"
       }
     },
     {
@@ -166,10 +166,10 @@
       "metadata": "https://opensidewalkmap.github.io/lima/metadata/processed/other_footways/stairways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 616496,
+      "byte_size": 615824,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "825d1cc60e3c1974f4f45504eb99bbc87cc4326f68e39291bd4ffca6a12e4d07"
+        "value": "eeda65315ff581cf6efd61528dbaa1f57ebab35403381b8c41f86c3a99ec1a05"
       }
     }
   ],
