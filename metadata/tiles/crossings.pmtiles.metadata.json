@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/lima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-21T17:24:11+00:00",
+    "updated": "2026-12-24T23:06:35+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-20T21:21:20Z",
+      "Data Fetching": "2026-12-23T21:21:27Z",
       "Versioning Data": "2026-12-20T14:43:28Z",
-      "Data Pre-Processing": "2026-12-21T17:18:31Z",
-      "Data Quality Tool": "2026-12-21T17:21:34Z",
-      "Completeness Analysis": "2026-12-21T17:23:57Z",
-      "Statistical Charts": "2026-12-21T17:24:11Z",
+      "Data Pre-Processing": "2026-12-24T22:59:18Z",
+      "Data Quality Tool": "2026-12-24T23:03:13Z",
+      "Completeness Analysis": "2026-12-24T23:06:21Z",
+      "Statistical Charts": "2026-12-24T23:06:35Z",
       "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "Pipeline Success": "2026-12-20T14:20:11Z",
+      "Pipeline Success": "2026-12-21T17:34:47Z",
       "Wiki check for keys": "2026-12-20T14:46:32Z"
     }
   },
@@ -101,11 +101,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-21T17:24:11+00:00",
+    "generated_at": "2026-12-24T23:06:35+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "commit_date": "2026-12-18T16:16:26-03:00"
+      "commit": "4bbbb0a8a48c63c0c0f102fef0f49eb2dc6d1769",
+      "commit_date": "2026-12-24T19:54:02-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -116,10 +116,10 @@
     "download_url": "https://opensidewalkmap.github.io/lima/data/tiles/crossings.pmtiles",
     "media_type": "application/vnd.pmtiles",
     "format": "PMTiles",
-    "byte_size": 4666149,
+    "byte_size": 4666031,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "7775b65248c1e6b36899c0c08860b06ad717fec62252cb70d9d3bdcccf43e2c8"
+      "value": "6e212f3ce4544920ce225d4e0182cf8e43afd3f8c1365b39c4fce1cd27091e73"
     }
   },
   "links": [
