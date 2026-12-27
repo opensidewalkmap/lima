@@ -1,20 +1,20 @@
 {
     "schema_version": 1,
     "node_name": "Lima",
-    "generated_at": "2026-12-25T15:19:25.207813+00:00",
+    "generated_at": "2026-12-27T14:55:59.025843+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
-            "total": 72830,
-            "known": 72830,
+            "total": 72843,
+            "known": 72843,
             "unknown": 0,
             "unknownPercent": 0.0,
             "knownCategoryCount": 8,
             "categories": [
                 {
                     "value": "main_footways",
-                    "count": 36735,
-                    "percent": 50.44,
+                    "count": 36748,
+                    "percent": 50.45,
                     "color": "#299077"
                 },
                 {
@@ -62,17 +62,17 @@
             ],
             "dominant": {
                 "value": "main_footways",
-                "count": 36735,
-                "percent": 50.44,
+                "count": 36748,
+                "percent": 50.45,
                 "color": "#299077"
             },
-            "shannonEntropy": 1.353619,
-            "effectiveDiversity": 3.87141,
-            "lengthFeatureCount": 71232,
-            "totalLengthKm": 4840.726837,
+            "shannonEntropy": 1.353499,
+            "effectiveDiversity": 3.870948,
+            "lengthFeatureCount": 71245,
+            "totalLengthKm": 4842.295242,
             "unknownLengthKm": 0.0,
             "lengthKmByCategory": {
-                "main_footways": 2117.730209,
+                "main_footways": 2119.298615,
                 "sidewalks": 1438.937762,
                 "stairways": 359.272256,
                 "crossings": 59.165958,
@@ -655,56 +655,56 @@
         },
         "age": {
             "kind": "numeric",
-            "total": 72830,
+            "total": 72843,
             "known": 72765,
-            "unknown": 65,
-            "unknownPercent": 0.09,
+            "unknown": 78,
+            "unknownPercent": 0.11,
             "invalid": 0,
-            "min": 0.019165,
-            "max": 22.376454,
-            "mean": 4.847539,
-            "median": 4.440794,
+            "min": 0.024641,
+            "max": 22.38193,
+            "mean": 4.853015,
+            "median": 4.44627,
             "bins": [
                 {
                     "label": "0–<2",
                     "lower": 0.0,
                     "upper": 2.0,
-                    "count": 11535,
+                    "count": 11524,
                     "color": "#90d743"
                 },
                 {
                     "label": "2–<4",
                     "lower": 2.0,
                     "upper": 4.0,
-                    "count": 19371,
+                    "count": 19328,
                     "color": "#35b779"
                 },
                 {
                     "label": "4–<6",
                     "lower": 4.0,
                     "upper": 6.0,
-                    "count": 18527,
+                    "count": 18581,
                     "color": "#21918c"
                 },
                 {
                     "label": "6–<8",
                     "lower": 6.0,
                     "upper": 8.0,
-                    "count": 11231,
+                    "count": 11228,
                     "color": "#31688e"
                 },
                 {
                     "label": "8–<10",
                     "lower": 8.0,
                     "upper": 10.0,
-                    "count": 7968,
+                    "count": 7963,
                     "color": "#443983"
                 },
                 {
                     "label": "10+",
                     "lower": 10.0,
                     "upper": null,
-                    "count": 4133,
+                    "count": 4141,
                     "color": "#440154"
                 }
             ],
@@ -735,10 +735,10 @@
         },
         "n_revs": {
             "kind": "numeric",
-            "total": 72830,
+            "total": 72843,
             "known": 72741,
-            "unknown": 65,
-            "unknownPercent": 0.09,
+            "unknown": 78,
+            "unknownPercent": 0.11,
             "invalid": 24,
             "min": 1.0,
             "max": 41.0,
