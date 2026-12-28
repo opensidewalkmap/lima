@@ -1,8 +1,8 @@
 {
     "provider": "geofabrik_city_replication",
     "source_url": "https://download.geofabrik.de/south-america/peru/updates",
-    "sequence": 4970,
-    "sha256": "9cd7b8635ea360c38146d96130c3df42e50b456727abc8cb1033e5ef0dee51f3",
-    "snapshot_timestamp": "2026-12-26T21:21:21Z",
-    "acquired_at": "2026-12-27T14:57:13Z"
+    "sequence": 4971,
+    "sha256": "32e6692cd3f8410334c834be1acda3a0aa081b26328f59ec0c08b1077758df30",
+    "snapshot_timestamp": "2026-12-27T21:21:36Z",
+    "acquired_at": "2026-12-28T18:19:23Z"
 }

@@ -70,14 +70,14 @@
     "geometry": "https://opensidewalkmap.github.io/lima/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-27T15:38:43+00:00",
+    "updated": "2026-12-28T18:20:39+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-26T21:21:21Z",
+      "Data Fetching": "2026-12-27T21:21:36Z",
       "Versioning Data": "2026-12-27T15:34:37Z",
-      "Data Pre-Processing": "2026-12-27T15:34:49Z",
-      "Data Quality Tool": "2026-12-27T15:35:17Z",
-      "Completeness Analysis": "2026-12-27T14:58:40Z",
-      "Statistical Charts": "2026-12-27T15:35:29Z",
+      "Data Pre-Processing": "2026-12-28T18:16:19Z",
+      "Data Quality Tool": "2026-12-28T18:18:36Z",
+      "Completeness Analysis": "2026-12-28T18:20:26Z",
+      "Statistical Charts": "2026-12-28T18:20:39Z",
       "OSWM Codebase Revision": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
       "Pipeline Success": "2026-12-27T15:08:59Z",
       "Wiki check for keys": "2026-12-27T15:38:43Z"
@@ -103,7 +103,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-27T15:38:43+00:00",
+    "generated_at": "2026-12-28T18:20:39+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
@@ -122,7 +122,7 @@
       "byte_size": 2955,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "185552e89d7cdce0126b8f0637bc2f3891d9b4b1a1a1648d4a1d55bc4713d546"
+        "value": "f51e9abbbc3b4fb6758bb576ccc2a344bb743569130009498485b978d9f356a9"
       }
     },
     {
@@ -131,10 +131,10 @@
       "metadata": "https://opensidewalkmap.github.io/lima/metadata/routing/network.oswmg.metadata.json",
       "media_type": "application/octet-stream",
       "format": "OSWM Binary Graph",
-      "byte_size": 21064000,
+      "byte_size": 21068432,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "bebeedd8e4e53c419d460d50f1735062c839c7fbca3fc7cc8e05885a6965e007"
+        "value": "32d98b71da52d44c5ae3883bc7c30ddac0fa35ff380980384768502e5cb3cf98"
       }
     },
     {
@@ -143,10 +143,10 @@
       "metadata": "https://opensidewalkmap.github.io/lima/metadata/routing/network.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 7278529,
+      "byte_size": 7298337,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "0c45224f1e1674667e1e5364f4ea05429cdc3be84822b6cf53e790296e36d797"
+        "value": "a4deb46c6fee62685a8bf03e6f3070f43fb8f50b3952504646a6c8696dd52205"
       }
     },
     {
@@ -155,10 +155,10 @@
       "metadata": "https://opensidewalkmap.github.io/lima/metadata/routing/network.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 21382924,
+      "byte_size": 21385352,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "50bbdaa52f6824a73b3000862a83686744c744212ca4bd118fda24ae5c991c79"
+        "value": "560b64b5d42186e609ce77b5eb938a4e740465ed1142ba395176c71b25bbeeb6"
       }
     },
     {
@@ -170,7 +170,7 @@
       "byte_size": 3923,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "4a1fab226085ca3b4ab0e21ad1b88ce45f31454a2386431e71604eab9065b1a0"
+        "value": "aa15d81020b65c71db16119f89796c3ac4f7d68b578a1251d436f18b1307cf89"
       }
     },
     {
@@ -179,10 +179,10 @@
       "metadata": "https://opensidewalkmap.github.io/lima/metadata/routing/slope_cache.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 12586511,
+      "byte_size": 12587393,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "8da2b77ccd691cdc37b08356437e65a3600ef815004d146d16c4515b99887a3f"
+        "value": "1ed4c2f39b09bcbb2ae389182e0fa0aa8310a7383d4563de7b34798932136060"
       }
     },
     {
@@ -194,7 +194,7 @@
       "byte_size": 219,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "81581f0d990ecc8d536958977ecd88d81ea7448d1b9dbddc41b43e964d457315"
+        "value": "1037e75f58b88a5c099dca0b01e2c6508890fd5c3d89d6faafaab5730e6d7621"
       }
     }
   ],
