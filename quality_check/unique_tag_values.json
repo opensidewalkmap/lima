@@ -3761,7 +3761,8 @@
             "Puente Linea Amarilla"
         ],
         "parking:both": [
-            "no"
+            "no",
+            "yes"
         ],
         "noname": [
             "yes"
@@ -3791,9 +3792,7 @@
         ],
         "parking:lane:both": [
             "no_stopping",
-            "perpendicular",
-            "no_parking",
-            "diagonal"
+            "no_parking"
         ],
         "sidewalk:left": [
             "yes"
@@ -3910,6 +3909,10 @@
         ],
         "place": [
             "square"
+        ],
+        "parking:both:orientation": [
+            "perpendicular",
+            "diagonal"
         ],
         "service": [
             "alley",
@@ -4040,7 +4043,10 @@
         "source:geometry": [
             "Maxar Premium Imagery (Beta)"
         ],
-        "parking:lane:right": [
+        "parking:right": [
+            "yes"
+        ],
+        "parking:right:orientation": [
             "perpendicular"
         ],
         "check_date:handrail": [
